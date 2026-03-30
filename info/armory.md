@@ -22,4 +22,4 @@
 
 .additem 3032 400
 .additem 11285
-dfg
+.additem 3030 стрелы 30 лвлв
