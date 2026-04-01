@@ -48,3 +48,5 @@ IndividualProgression.Enable = 1
 
 Если хочешь чтобы все начинали сразу с WotLK контента — поставь:
 IndividualProgression.StartingProgression = 14
+
+.ip set 4 // individual progression
